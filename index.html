@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habiba Chic – Elegant Women's Fashion</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a onclick="showPage('home')" class="active">Home</a></li>
+      <li><a onclick="showPage('about')">About</a></li>
+      <li><a onclick="showPage('contact')">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home -->
+  <div id="home" class="page active">
+    <header class="hero">
+      <div class="hero-content">
+        <h1>Habiba Chic</h1>
+        <p class="tagline">Timeless Elegance for the Modern Woman</p>
+      </div>
+    </header>
+
+    <section>
+      <h2>Featured Collection</h2>
+      <div class="products-grid">
+
+        <div class="product-card">
+          <img src="https://i0.wp.com/greenweddingshoes.com/wp-content/uploads/2022/06/pink-and-blue-floral-bridesmaid-dresses.jpeg" alt="Floral Maxi Dress">
+          <div class="product-info">
+            <h3>Floral Maxi Dress</h3>
+            <div class="price">$58</div>
+            <a href="#" class="btn">Shop Now</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/788c7c21-55d4-41b2-8b9a-d1cdf1e648fd.__CR0,0,970,600_PT0_SX970_V1___.jpg" alt="Chiffon Blouse">
+          <div class="product-info">
+            <h3>Chiffon Bow Blouse</h3>
+            <div class="price">$42</div>
+            <a href="#" class="btn">Shop Now</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://www.byrdie.com/thmb/eVvQsGIF6aQPNv6WWPVipeLqk8g=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/byr-best-dress-pants-for-curvy-figures-tout-404fd0ff5d1c47bb9e85be7244f5ebd1.jpg" alt="Tailored Pants">
+          <div class="product-info">
+            <h3>High-Waist Tailored Pants</h3>
+            <div class="price">$49</div>
+            <a href="#" class="btn">Shop Now</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://www.clarehaggas.com/cdn/shop/articles/Clare-Haggas-Its-Dogs-Life-Navy-Blue-Fawn-Beige-Wool-Silk-Scarf-Shawl-Banner.jpg?v=1702818513" alt="Luxury Silk Scarf">
+          <div class="product-info">
+            <h3>Luxury Silk Scarf</h3>
+            <div class="price">$28</div>
+            <a href="#" class="btn">Shop Now</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </div>
+
+  <!-- About -->
+  <div id="about" class="page">
+    <header class="hero" style="background-image: linear-gradient(rgba(74,44,63,0.6), rgba(74,44,63,0.4)), url('https://storage.googleapis.com/windsor-cms/media/2023/03/78bc2cb5-34-wedding-shower-dresses-for-brides-guests.jpg');">
+      <div class="hero-content">
+        <h1>About Us</h1>
+      </div>
+    </header>
+
+    <section>
+      <h2>Our Story</h2>
+      <p style="max-width: 800px; margin: 0 auto 2rem; text-align: center; font-size: 1.15rem;">
+        Habiba Chic brings you elegant, modest, and modern women's fashion – designed with love, crafted with care.<br><br>
+        From timeless dresses to luxurious accessories, every piece is made to make you feel confident and beautiful.
+      </p>
+    </section>
+  </div>
+
+  <!-- Contact -->
+  <div id="contact" class="page">
+    <header class="hero" style="background-image: linear-gradient(rgba(74,44,63,0.55), rgba(74,44,63,0.35)), url('https://unmatchedbyu.com/cdn/shop/files/hero-banner1---party-25-collection_9c4cbfb9-4a2f-41d3-8d72-dff96ac9145e_1000x.jpg?v=1739142132');">
+      <div class="hero-content">
+        <h1>Contact Us</h1>
+      </div>
+    </header>
+
+    <section>
+      <h2>We're Here for You</h2>
+      <form>
+        <label for="name">Your Name</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" required>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" rows="6" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+
+      <p style="text-align: center; margin-top: 2.5rem; font-size: 1.1rem; color: #4a2c3f;">
+        Email: hello@habibachic.com<br>
+        WhatsApp: +92 321 1234567<br>
+        Karachi, Pakistan
+      </p>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Habiba Chic – Where Elegance Meets Style</p>
+  </footer>
+
+  <script>
+    function showPage(id) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+
+      document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+      event.target.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
